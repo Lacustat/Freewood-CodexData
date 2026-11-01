@@ -1,0 +1,5 @@
+Freewood-CodexData
+Die Daten stammen aus pfQuest von Shagu (https://github.com/shagu/pfQuest), MIT-Lizenz, siehe LICENSE-pfQuest.txt.
+pfQuest selbst nutzt die Datenbank von VMaNGOS (Vanilla 1.12). Es wurde nur ein kleiner Teil uebernommen und kompakt gepackt:
+Quest-Eckdaten und -Ketten, Namen, Item-Quellen (Drop-Chancen ab 0,5 %, Objekte, Haendler), Rollen und Spawn-Zellen.
+Erzeugt mit tools/pf2seed.lua. Live gemessene Daten im Codex gehen diesen Startdaten immer vor.
