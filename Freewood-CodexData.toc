@@ -2,7 +2,7 @@
 ## Title: Freewood |cffc89b3cCodex Data|r
 ## Notes: Starter data for the Freewood Codex: quest chains, item drops, vendors, roles and spawn points (Vanilla, from pfQuest, MIT license). Live data always wins.
 ## Notes-deDE: Startdaten für den Freewood-Codex: Questketten, Item-Drops, Händler, Rollen und Spawn-Punkte (Vanilla, aus pfQuest, MIT-Lizenz). Live-Daten gehen immer vor.
-## Author: Dominik (Daten: Shagu / pfQuest, VMaNGOS)
+## Author: Lacustat (Daten: Shagu / pfQuest, VMaNGOS)
 ## Version: 0.1.1
 ## LoadOnDemand: 1
 ## IconTexture: Interface\Icons\INV_Misc_Book_08
