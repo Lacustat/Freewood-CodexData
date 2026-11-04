@@ -6,6 +6,7 @@
 ## Version: 0.1.1
 ## LoadOnDemand: 1
 ## IconTexture: Interface\Icons\INV_Misc_Book_08
+## X-Wago-ID: E6gzwZN1
 
 Seed.lua
 Quests.lua
