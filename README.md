@@ -1,4 +1,4 @@
-# Freewood-Forever-CodexData
+# Freewood-CodexData
 
 **Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.1.1 · Interface 16001 (World of Warcraft: Forever).
 
